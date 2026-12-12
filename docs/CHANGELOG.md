@@ -8,7 +8,7 @@ notes the pull request (PR) it landed in, so it can always be traced back in the
 
 ## 2026-12-12
 
-### The automatic checks now run the tests (PR #N)
+### The automatic checks now run the tests (PR #4)
 
 - Every proposed change already had its code checked for typing mistakes; now the automatic tests run too
   (ID card and QR code generation, and that the services are reachable only through the secure web

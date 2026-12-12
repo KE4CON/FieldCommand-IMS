@@ -40,7 +40,8 @@ class ServicesBindLocalhost(unittest.TestCase):
 
     def test_core_services_bind_localhost(self):
         for fn, port in self.SERVICES.items():
-            src = open(os.path.join(ROOT, "python", fn), encoding="utf-8").read()
+            with open(os.path.join(ROOT, "python", fn), encoding="utf-8") as fh:
+                src = fh.read()
             self.assertRegex(src, r'HTTPServer\(\(["\']127\.0\.0\.1["\'] *, *' + port,
                              f"{fn} must bind 127.0.0.1:{port} (reached via nginx /svc/{port})")
             self.assertNotRegex(src, r'HTTPServer\(\(["\']0\.0\.0\.0["\'] *, *' + port,

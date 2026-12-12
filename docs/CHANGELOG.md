@@ -8,6 +8,13 @@ notes the pull request (PR) it landed in, so it can always be traced back in the
 
 ## 2026-12-12
 
+### The automatic checks now run the tests (PR #N)
+
+- Every proposed change already had its code checked for typing mistakes; now the automatic tests run too
+  (ID card and QR code generation, and that the services are reachable only through the secure web
+  address), so a change that breaks them can't be merged unnoticed.
+- The engineering standard copy is updated to 1.3.2.
+
 ### Adopted the KE4CON Engineering Standard 1.2.2 — registration (Pass 1)
 
 This project now follows the KE4CON Engineering Standard: a copy is in `standards/`, CLAUDE.md imports its one-page summary, and a weekly check warns when the copy falls behind. Nothing in the project's code or documents changed. The adoption audit (comparing the project with every part of the standard and fixing the gaps) follows in later pull requests; its findings go in `docs/internal/audit/FINDINGS.md`.

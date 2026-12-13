@@ -45,3 +45,11 @@ jobs:
 
       - name: JavaScript — node --check every HTML <script> block and .js
         run: python scripts/preflight_check.py --js-only
+
+      # The unit tests (tests/). Only the packages the tests import; the Pi installs its own set in
+      # scripts/install.sh.
+      - name: Install the packages the tests import
+        run: python -m pip install reportlab
+
+      - name: Unit tests
+        run: python -W error::ResourceWarning -m unittest discover -s tests -v

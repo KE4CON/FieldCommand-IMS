@@ -1,6 +1,6 @@
 # Engineering and Design Principles
 
-*KE4CON Engineering Standard v1.2.2 — the standing rules every decision follows.*
+*KE4CON Engineering Standard v1.3.2 — the standing rules every decision follows.*
 
 > **In a nutshell.** Order the work so nothing finished has to be redone. Never guess — and verify
 > independently. Only claim what you can test.

@@ -1,6 +1,6 @@
 # Quality Assurance (QA) Process
 
-*KE4CON Engineering Standard v1.3.2 — how bugs are found, fixed and kept from coming back.*
+*KE4CON Engineering Standard v1.4.1 — how bugs are found, fixed and kept from coming back.*
 
 > **In a nutshell.** Nothing merges unless it builds with zero warnings and every test passes on Windows,
 > macOS and Linux. Every bug gets a regression test before you move on. Audits use named methods

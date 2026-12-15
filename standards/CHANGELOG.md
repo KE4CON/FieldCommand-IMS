@@ -5,6 +5,32 @@ why, and the pull request.
 
 ---
 
+## 1.4.1 — 2026-12-14
+
+### Clarify P12 before recommending a change (patch)
+
+- In MeshCore Communications, advice assumed deferred parts were available and later replaced a
+  selected part without explaining why. Clarify how Claude and Codex check the same decision record,
+  flag gaps in history and explain any proposed change before the owner decides. PR #14.
+
+## 1.4.0 — 2026-12-12
+
+### One shared PDF maker; picture capture can never see the owner's data (minor — new templates and a rule)
+
+- **New templates `templates/make_pdf.py` + `templates/word_pdf.ps1`** (DOCUMENTATION.md, "House doc
+  pipeline"; README): the rule already said every guide is published as .docx and .pdf through
+  `docs/docs_generators/make_pdf.py`, but that file lived only in SDS Studio, so other projects wrote their
+  own (IcomRigControl's makes PDFs only on Windows with Word; OpenTrack's guides had none). The SDS Studio
+  version — Word on Windows, LibreOffice elsewhere, Contents page filled in with real page numbers, the
+  .docx never saved — is now the template, with its project names taken out. Owner rule: shared code
+  lives in the standard as a template, never copied from one project into another.
+- **DOCUMENTATION.md ("Screenshots") and STACK-DOTNET.md:** the capture command must run the program with
+  the home and settings/data folders pointed at a throw-away folder, created first, and that folder as the
+  current directory; on Windows and macOS, where that is not possible, it refuses. Found 2026-12-12 while
+  scripting the SDS Studio and IcomRigControl pictures (each project's findings ledger, "Candidates for the
+  standard"): one would have pictured the owner's own activity history, and the other wrote log files into
+  the repository because .NET returns "" for a special folder that does not exist on Linux.
+
 ## 1.3.2 — 2026-12-12
 
 ### Guide pictures: a shot list, one command that retakes them, and retake-with-the-change (patch)

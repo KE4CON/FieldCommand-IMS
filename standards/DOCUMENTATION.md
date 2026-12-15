@@ -1,6 +1,6 @@
 # Documentation and Installer Standards
 
-*KE4CON Engineering Standard v1.3.2 — applies to **every** user-facing document (installation guide, user
+*KE4CON Engineering Standard v1.4.1 — applies to **every** user-facing document (installation guide, user
 manual, programming guide, README) and **every** installer or setup script, in every project.*
 
 > **In a nutshell.** Write for a busy, non-technical reader who copies commands literally. Spell out every
@@ -92,6 +92,9 @@ with python-docx (both agree), and by comparing the style code (the values were 
   LibreOffice over UNO; `PDF_ENGINE=word|libreoffice` overrides. Word's page breaks differ from
   LibreOffice's, so rebuild all three guides with the same engine. Rebuild all PDFs with
   `python docs/docs_generators/make_pdf.py`. Commit the .pdf with its .docx, always together.
+  **Copy `templates/make_pdf.py` and `templates/word_pdf.ps1` unchanged** into `docs/docs_generators/`
+  (standard 1.4.0); a project with its own older PDF step (for example a Word-only one that skips the PDF
+  on a Mac) moves to the templates the next time its docs are touched.
 - **Hardware test checklist** (`docs/test-checklist/`), for any project that talks to hardware: printable
   test sheets, one PDF per supported operating system plus a combined one, in
   `docs/published/<Project>_Test_Checklist_*.pdf`. The items live in `checklist_data.py`;
@@ -163,6 +166,14 @@ project that puts pictures in its guides keeps them **listed, generated and reta
   drawn, saves the PNG and exits. Fixture data only — never the owner's real cards, logs, call signs of
   other people, addresses or tokens. On Linux and in CI it runs under a virtual display (Xvfb); STACK-DOTNET
   says how for Avalonia.
+- **The capture command cannot see the owner's data** (standard 1.4.0). Fixture data is not enough on its
+  own: the program also reads its settings, history, logs and recordings from the user's folders, and any
+  of them can end up in a picture. So the command runs the program with the home folder and every
+  settings/data folder pointed at a new throw-away folder — **created before the program starts** — and
+  with that folder as the current directory. Where the operating system does not let a command redirect
+  those folders (Windows, macOS), the command refuses to run and says to use Linux (WSL on Windows). Found
+  2026-12-12 (CHANGELOG 1.4.0): one capture would have shown the owner's own activity history, and another,
+  run from the repository, wrote log files into the repository itself (STACK-DOTNET says why).
 - **Retake with the change.** A PR that changes how a window looks retakes that window's AUTO pictures in
   the same PR (and says which in its description); a new window adds its row to the shot list in the same
   PR as the window. LIVE and PHOTO rows it affects are marked "retake" for the owner.

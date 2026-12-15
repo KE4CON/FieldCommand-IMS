@@ -6,6 +6,10 @@ notes the pull request (PR) it landed in, so it can always be traced back in the
 
 ---
 
+## 2026-12-14
+
+- **Engineering Standard 1.4.1 (PR #5).** Updated the shared rules from 1.3.2. Before proposing a change, check prior decisions, corrections and commitments. Explain what changed and keep the approved choice until the owner agrees to a replacement.
+
 ## 2026-12-12
 
 ### The automatic checks now run the tests (PR #4)

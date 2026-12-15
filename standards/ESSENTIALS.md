@@ -1,6 +1,6 @@
 # KE4CON Engineering Standard — Essentials
 
-*Version 1.3.2. The rules that apply in every session of every project. This file is what projects
+*Version 1.4.1. The rules that apply in every session of every project. This file is what projects
 import into CLAUDE.md; the full documents (same folder) give the reasons and details — read them when
 the task calls for it.*
 
@@ -29,7 +29,11 @@ the task calls for it.*
 - **P10 Every bug gets a regression test** before moving on.
 - **P11 Trust evidence, not memory.** Build and test before changing anything. Check status claims against the
   code and `git log`. After a large write, check size/line count and read both ends.
-- **P12 Record decisions** with findings, choice, and what would reopen them ("do not revisit without new evidence").
+- **P12 Record decisions** with findings, choice and what would reopen them. Before recommending anything,
+  review the entire available conversation chain, prior advice, corrections, current files, shared decisions
+  and purchase status. Flag missing history and ask if it matters. Correct errors explicitly. Revisit a
+  choice only on new evidence or owner direction. Explain the old choice, evidence, comparison and impact.
+  Keep the choice until the owner approves a change, then update the shared record.
 - **P13 One source of truth** per generated file, declared in a manifest; never hand-edit generated output;
   regenerate in the same commit as the edit; a CI drift guard (date stamps masked) enforces it.
 - **P14 Ask before redesigning**; build phases in order; the backlog is not a plan.

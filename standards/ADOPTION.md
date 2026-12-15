@@ -1,6 +1,6 @@
 # Adopting the Standard
 
-*KE4CON Engineering Standard v1.3.2 — how a project comes under the standard, and where every project stands.*
+*KE4CON Engineering Standard v1.4.1 — how a project comes under the standard, and where every project stands.*
 
 > **In a nutshell.** Each project adopts the standard in one pull request: copy the standard in, add the
 > CLAUDE.md section, start the changelog and findings ledger, add the CI checks, and write a short

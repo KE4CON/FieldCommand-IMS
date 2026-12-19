@@ -6,7 +6,11 @@ notes the pull request (PR) it landed in, so it can always be traced back in the
 
 ---
 
-## 2026-12-19 — Emergency operations\n\n- Sync KE4CON 1.5.0 and share P17 between Claude and Codex. Operator trials remain open.\n\n## 2026-12-14
+## 2026-12-19 — Emergency operations
+
+- Sync KE4CON 1.5.0 and share P17 between Claude and Codex. Operator trials remain open.
+
+## 2026-12-14
 
 - **Engineering Standard 1.4.1 (PR #5).** Updated the shared rules from 1.3.2. Before proposing a change, check prior decisions, corrections and commitments. Explain what changed and keep the approved choice until the owner agrees to a replacement.
 
